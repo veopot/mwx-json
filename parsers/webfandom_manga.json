@@ -1,0 +1,306 @@
+{
+	"id": 42261,
+	"version": 1,
+	"title": "WebFandom (Manga)",
+	"host": "https://webfandom.ru/",
+	"public_link": "https://webfandom.ru/browse/manga",
+	"folder": "webfandom",
+	"name": "webfandom",
+	"language": "ru",
+	"encoding": "utf-8",
+	"chapters_order": false,
+	"icon_link": "https://raw.githubusercontent.com/veopot/mwx-json/main/img/webfandom.png",
+	"self_link": "https://raw.githubusercontent.com/veopot/mwx-json/main/parsers/webfandom_manga.json",
+	"self_link2": "https://fant.my1.com/mwparser/mwx/json/webfandom_manga.json",
+	"catalog_link": "https://raw.githubusercontent.com/veopot/mwx-json/main/catalogs/webfandom_manga.zip",
+	"file_type": "sqlite",
+	"author": {
+		"name": "MWX",
+		"email": "fant-net@ya.com"
+	},
+	"manga_list_complete": {
+		"iterator": {
+			"base_url": "https://webfandom.ru/api/v1/catalog/publications/?limit=40&sort=-views&type=MANGA&offset=",
+			"append_nums": {
+				"from": 0,
+				"to": 11352,
+				"step": 40
+			}
+		},
+		
+		"add_manga": {
+			"next": "\"uid\":",
+			"title": {
+				"token1": "\"name\":\"",
+				"token2": "\""
+			},
+			"link": {
+				"token1": "\"slug\":\"manga-",
+				"token2": "\",",
+				"replace": {
+					"prefix": "https://webfandom.ru/publications/manga-"
+				}
+			},
+			"uniq": {
+				"token1": "\"slug\":\"manga-",
+				"token2": "\","
+			}
+		},
+		"rating_auto_inc": {
+			"start": "20000",
+			"inc": -1
+		}
+	},
+	"manga_search_complete": {
+		"search_link": "https://webfandom.ru/api/v1/catalog/publications/?search=$query$&sort=-views",
+		"query_type": "GET",
+		"add_manga": {
+			"next": "\"type\":\"MANGA\"",
+			 
+			"title": {
+				"before": "\"categories_manga\"",
+				"token1": "\"name\":\"",
+				"token2": "\""
+			},
+			"link": {
+				"token1": "\"slug\":\"manga-",
+				"token2": "\",",
+				"replace": {
+					"prefix": "https://webfandom.ru/publications/manga-"
+				}
+			},
+			"uniq": {
+				"token1": "\"slug\":\"manga-",
+				"token2": "\","
+			},
+			"cover": {
+				"before": "\"categories_manga\"",
+				"token1": "\"image\":\"",
+				"token2": "\"",
+				"replace": {
+					"prefix": "https://webfandom.ru/"
+				}
+			}
+		}
+	},
+	"manga_complete": {
+		"headers": {
+                "cookie": "refresh_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoicmVmcmVzaCIsImV4cCI6MTc5NzQxNjA1MSwiaWF0IjoxNzk2MjA2NDUxLCJqdGkiOiI4MjJlMTQ4NTc3YzM0ZDdjYWVkMWZhNTk5YjA0NzE4OSIsInVzZXJfaWQiOjcwNTkwfQ.rAph2YYzJpmHtYcRoraaxHNOPVo7NFczqIdx4Jwp-3k",
+				"Accept": "*/*",
+                "Referer": "https://webfandom.ru"
+            },	
+		
+		
+		"Uniq": {
+			"token1": "\"url\":\"https://webfandom.ru/publications/",
+			"token2": "\""
+		},
+		
+		"title": {
+			"token1": "<h1 class=\"mb-0 font-bold text-2xl leading-tight! not-md:text-center\">",
+			"token2": "</h1>",
+                "replace":{ "match": "\\\\\"", "text": "'" }
+		},
+		"additional_title": {
+			"token1": "\"alternateName\":[",
+			"token2": "\"]"
+		},
+		
+		"cover": {
+			"token1": "\"image\":\"",
+			"token2": "\""
+		},
+		"author": {
+            "token1": ">Авторы</h3>",
+            "token2": "</ul>",
+            "replace": [
+			    { "match": "</span><!----></div>",  "text": ", " }, 
+                {
+                    "clear_escape": true
+                },
+                {
+                    "clear_html": true
+                },
+                {
+                    "match": "<.*>",
+                    "text": " "
+                },
+                {
+                    "match": "’",
+                    "text": "’"
+                }
+            ]
+        },
+		
+		
+		
+		
+		"status":      { 
+		
+		"single": "Сингл<", 
+		"complete": "\"creativeWorkStatus\":\"Закончен\"",
+		"ongoing": "\"creativeWorkStatus\":\"Продолжается\"",
+		"licensed": "\"creativeWorkStatus\":\"Лицензированно\"",
+		"empty": "Нет глав<" },
+		
+		
+		
+		"summary": {
+			"token1": "<div class=\"mt-5 text-sm lg:text-base wrap-anywhere\">",
+			"token2": "</div>",
+			"replace": [
+			    { "match": "[\\r\\n]+", "text": " " },
+			    {
+                    "clear_escape": true
+                },
+                {
+                    "clear_html": true
+                },
+			    {
+					"match": "<.*?>",
+					"text": ""
+				},
+				{
+					"match": "\\\\\"",
+					"text": "'"
+				}
+			]
+		},
+		"add_genres": {
+			"token1": "\"genre\":[",
+			"token2": "]",
+			"split" : "\",\""
+			},
+		
+		
+		"add_tags": {
+			"token1": "\"keywords\":\"",
+			"token2": "\",",
+			"split": ","
+		},
+		
+		"is_mature": {
+			"values": [
+				"эротика",
+				"юри",
+				"яой"
+			]
+		},
+		
+		"chapters_from_page": {
+            "token1": "<meta property=\"og:url\" content=\"https://webfandom.ru/publications/",
+            "token2": "\"",
+            "replace":[
+		    { "prefix": "https://webfandom.ru/api/v1/catalog/publications/" },
+			{"sufix": "/chapters/?ordering=asc&limit=10000"  }
+		        ]
+		},
+		
+		"add_chapter": {
+			"headers": {
+                "cookie": "refresh_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoicmVmcmVzaCIsImV4cCI6MTc5NzQxNjA1MSwiaWF0IjoxNzk2MjA2NDUxLCJqdGkiOiI4MjJlMTQ4NTc3YzM0ZDdjYWVkMWZhNTk5YjA0NzE4OSIsInVzZXJfaWQiOjcwNTkwfQ.rAph2YYzJpmHtYcRoraaxHNOPVo7NFczqIdx4Jwp-3k",
+				"Accept": "*/*",
+                "Referer": "https://webfandom.ru"
+            },	
+		
+			"start": "\"results\"",
+			"end": "]}",
+			"next": "\"is_access\":",
+			"link": {
+				"token1": "\"slug\":\"",
+				"token2": "\"",
+				"replace":{"prefix": "https://webfandom.ru/reader/manga/"}
+			},
+			"uniq": {
+				"after": "\"slug\"",
+				"token1": "\"volume\":",
+				"token2": "\",\"date",
+				"replace": [{
+						"match": "(.*?),\"chapter\":(.*?),\"name\":\"(.*)",
+						"text": "Том $1 Глава $2"
+					}, {
+						"match": ".0",
+						"text": ""
+					}
+				]
+			},
+			"title": {
+				"after": "\"slug\"",
+				"token1": "\"volume\":",
+				"token2": "\",\"date",
+				"replace": [
+				{"match": "\\.0","text": "" },
+				{
+				"match": "(.*?),\"chapter\":(.*?),\"name\":\"(.*)",
+				"text": "Том: $1 Глава: $2"
+			    }
+			]
+			}
+		}
+	},
+	"chapter_complete": {
+		"headers": {
+                "cookie": "refresh_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoicmVmcmVzaCIsImV4cCI6MTc5NzQxNjA1MSwiaWF0IjoxNzk2MjA2NDUxLCJqdGkiOiI4MjJlMTQ4NTc3YzM0ZDdjYWVkMWZhNTk5YjA0NzE4OSIsInVzZXJfaWQiOjcwNTkwfQ.rAph2YYzJpmHtYcRoraaxHNOPVo7NFczqIdx4Jwp-3k",
+				"Accept": "*/*",
+                "Referer": "https://webfandom.ru"
+            },	
+		"add_numeration": true,
+		"images": true,
+		"add_pages":
+		{
+			"start": "<body>",
+			"token1": "\"/media/catalog/manga_content/",
+			"token2": "\"",
+			"end": "</body>",
+			"replace": { "prefix": "https://webfandom.ru/media/catalog/manga_content/" } 
+			
+		}
+	},
+	"test": [{
+			"proc": "manga_list_complete",
+			"assert": {
+				"mangas": [{
+						"title": "Поднятие уровня в одиночку",
+						"link": "https://webfandom.ru/manga/ore-dake-level-up-na-ken",
+						"uniq": "ore-dake-level-up-na-ken"
+					}
+				],
+				"mangas_count": ">=14"
+			}
+		}, {
+			"proc": "manga_complete",
+			"link": "https://webfandom.ru/publications/manga-reinkarnatsiya-temnogo-magistra",
+			"title": "Поднятие уровня в одиночку / Solo Leveling",
+			"assert": {
+				"cover": "@https://static2.webfandom.ru/posters/102/rFwK7CbKgdXaTYVOgy44OJ5yEF9HaL559M3kTiE3_mini.jpg",
+				"summary": "@^(Десять лет назад распахнулись)",
+				"tags": "@fantasy",
+				"status": "complete",
+				"genres_count": ">=2",
+				"chapters_count": ">=130",
+				"chapters": [
+		{
+            "folder": "Том 4 Глава 7\\",
+            "link": "https://webfandom.ru/reader/manga/manga-reinkarnatsiya-temnogo-magistra-v4-c207",
+            "title": "Том: 4 Глава: 207"
+        },
+        {
+            "link": "https://webfandom.ru/reader/manga/manga-reinkarnatsiya-temnogo-magistra-v4-c206",
+            "title": "Том: 4 Глава: 206"
+        }
+				]
+			}
+		}, {
+			"proc": "chapter_complete",
+			"link": "https://webfandom.ru/reader/manga/manga-vyizhivanie-v-roli-gornichnoj-horror-igryi-v1-c50_0",
+			"assert": {
+				"pages": [
+		{"image": "https://webfandom.ru/media/catalog/manga_content/2024-04-14/0_AoAlVZ0.jpeg"},
+        {"image": "https://webfandom.ru/media/catalog/manga_content/2024-04-14/1_bfUVCGe.jpeg"},
+        {"image": "https://webfandom.ru/media/catalog/manga_content/2024-04-14/2_lcqdbDx.jpeg"}
+				],
+				"pages_count": "8"
+			}
+		}
+	]
+}
