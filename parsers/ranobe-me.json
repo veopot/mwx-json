@@ -1,6 +1,6 @@
 {
    "id":40257,
-   "version":7,
+   "version":8,
    "title":"Ranobe.me",
    "host":"https://ranobe.me",
    "public_link":"https://ranobe.me/ranobe/",
@@ -203,7 +203,11 @@
          "title":{
             "skip":"href=\"",
             "token1":"\">",
-            "token2":"</"
+            "token2":"</",
+                "replace": {
+                    "match": "\\.",
+                    "text": ""
+                }
           }
       }
 
