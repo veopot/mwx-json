@@ -1,6 +1,6 @@
 {
     "id": 40254,
-    "version": 2,
+    "version": 3,
     "title": "Ранобэс",
     "host": "https://ranobes.com",
     "public_link": "https://ranobes.com/ranobe/",
@@ -24,8 +24,7 @@
 		"search_link": "https://ranobes.com/index.php?do=search",
 		"headers": {
 		        "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
-				"content-type": "application/x-www-form-urlencoded",
-				"Referer": "https://ranobes.com/"
+				"content-type": "application/x-www-form-urlencoded"
 			},
 		"form_data": {
 			"do": "search",
@@ -175,7 +174,12 @@
         }
     },
     "manga_complete": {
-
+            "headers": {
+		        "accept": "*/*",
+				"user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+				"cookie": "vb_t=Njk4MTM4NmJlZmUyNmFjN2NkMzE2YjEwZjJlMjUzNWR8MTc5NjM3Nzc5OA.f0a7aebae6d14702ea2c83320d31499dac66ed0f0d39a7ec5a5bdcd7e68b909b"
+			},
+			
         "content_type": {
             "default": "light_novels"
         },
@@ -211,14 +215,15 @@
             }
         },
 		
-		"add_tag": {
-			"after":"https://ranobes.com/cloud/events/",
-			"token1": "\">",
-			"token2": "</a>"
-		},
+		"add_tags": {
+            "start": "id=\"mc-fs-keyw\">",
+            "end": "</div>",
+            "token1": "\">",
+            "token2": "</"
+        },
 		
         "add_genres": {
-            "start": "itemprop=\"genre\">",
+            "start": "id=\"mc-fs-genre\">",
             "end": "</div>",
             "token1": "\">",
             "token2": "</"
@@ -231,49 +236,67 @@
                 ">Яой<"
             ]
         },
-		"status":    { 
-		"complete": "https://ranobes.com/cloud/status-trs/%D0%97%D0%B0%D0%B2%D0%B5%D1%80%D1%88%D0%B5%D0%BD%D0%BE/",
-		"ongoing": "https://ranobes.com/cloud/status-trs/%D0%90%D0%BA%D1%82%D0%B8%D0%B2%D0%B5%D0%BD/" 
+		"status":{ 
+		"complete": "/status-trs/Completed/\">Завершено</a>",
+		"ongoing": "/status-trs/Active/\">Активен</a>" 
 		        },
 		
 		
-		
-
-        "chapters_from_page": {
-            "after": "read-begin",
-            "token1": "href=\"/chapters/",
-            "token2": "\"",
-            "replace": {
-                "prefix": "https://ranobes.com/chapters/"
-            }, 
-			"next": {
-                "after": "class=\"page_next\"",
-                "token1": "href=\"",
-                "token2": "\"",
-                "stop": "/span"
+		"chapters_from_page": {
+            "after": "id='rate-dialog-data'>",
+            "token1": "{\"news\":",
+            "token2": ",",
+            "replace":[
+			{ "prefix": "https://ranobes.com/chapters/"},   
+            {"sufix": "/page/%%iterator_num%%/"}			
+            ],
+			
+			"iterator": {
+                "base_url": "",
+                "append_nums": {
+                    "from": 1
+                }
             }
-            
         },
-		
+                     
+        
 		
 		"add_chapter": {
-            "start": "<div id='dle-content'>",
-            "end": "<div class=\"block navigation ignore-select\">",
+			"headers": {
+		        "accept": "*/*",
+				"user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+				"cookie": "vb_t=Njk4MTM4NmJlZmUyNmFjN2NkMzE2YjEwZjJlMjUzNWR8MTc5NjM3Nzc5OA.f0a7aebae6d14702ea2c83320d31499dac66ed0f0d39a7ec5a5bdcd7e68b909b"
+			},
+            "start": "\"book_link\":",
+            "end": "\"count_all\":",
 
-            "next": "class=\"cat_block cat_line",
+            "next": "{\"id\":",
+			
             "link": {
-                "token1": "href=\"",
+                "token1": "\"link\":\"",
                 "token2": "\""
             },
             "uniq": {
-                "skip": "href=\"",
-                "token1": "title=\"",
-                "token2": "\""
+                "token1": "\"link\":\"https://ranobes.com/",
+                "token2": "\"",
+            "replace": [
+                {
+                    "match": "(.*?)/",
+                    "text": ""
+                },
+				{
+                    "match": ".html",
+                    "text": ""
+                }
+            ]
             },
             "title": {
-                "skip": "href=\"",
-                "token1": "title=\"",
-                "token2": "\""
+                "token1": "\"title\":\"",
+                "token2": "\"",
+                "replace": {
+                    "match": "глава",
+                    "text": "Глава"
+                }
             }
         }
 
@@ -291,7 +314,7 @@
             "token2": "\"",
             "end": "</head>",
 			"replace": [
-            { "prefix": "http://bypass.mwx.su/api/ranobe/download/?href=" },
+            { "prefix": "https://bypass.mwx.su/api/ranobe/download/?href=" },
             { "sufix": "&title=/ranobe.fb2"}
                 ]
         }
