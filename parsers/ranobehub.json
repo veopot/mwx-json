@@ -1,6 +1,6 @@
 {
    "id":40259,
-   "version":6,
+   "version":7,
    "title":"RanobeHub",
    "host":"https://ranobehub.org",
    "public_link":"https://ranobehub.org",
@@ -239,7 +239,7 @@
             "token2":"\",\"hasImages\"",
 			"replace" : [
 			{ "match" : "ume\":", "text" : "Том " },
-			{ "match" : ",\"number\":(.*),", "text" : "." },
+			{ "match" : ",\"number\":\\d+,", "text" : "." },
 			{ "match" : "\"title\":\"", "text" : " " },
 			{ "match" : "\\\\", "text" : "" }
 			]
