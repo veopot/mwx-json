@@ -1,6 +1,6 @@
 {
 	"id": 3075,
-	"version": 17, 
+	"version": 18, 
     
 	"old_sites": ["seimanga.me"],
 	
@@ -135,7 +135,7 @@
             },
 		
 		"add_tags":   {
-                "start": "App.UI.Components.ExpandableElements.init(' .cr-description', { strategy: 'text-lines-limit' })",
+                "start": "<div class=\"creation-element-tags\"",
 		        "end": "Creation.initExpandableTags('.cr-hero",
 				    "after": "href=\"/list/",  
 		            "token1": "<span>",
@@ -250,7 +250,7 @@
             },
 		
 		"add_tags":   {
-                "start": "App.UI.Components.ExpandableElements.init(' .cr-description', { strategy: 'text-lines-limit' })",
+                "start": "<div class=\"creation-element-tags\"",
 		        "end": "Creation.initExpandableTags('.cr-hero",
 				    "after": "href=\"/list/",  
 		            "token1": "<span>",
@@ -358,7 +358,7 @@
                 "token2": "\""
             },
 		"add_tags":   {
-                "start": "App.UI.Components.ExpandableElements.init(' .cr-description', { strategy: 'text-lines-limit' })",
+                "start": "<div class=\"creation-element-tags\"",
 		        "end": "Creation.initExpandableTags('.cr-hero",
 				    "after": "href=\"/list/",  
 		            "token1": "<span>",
