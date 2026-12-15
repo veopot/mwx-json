@@ -1,6 +1,6 @@
 {
 	"id": 2064,
-	"version": 18,
+	"version": 19,
 	
 	"old_sites": [
 	"yaoihub.ru",
@@ -39,9 +39,9 @@
 	"manga_search_complete": {	
     "headers": {
 			"Accept": "*/*",
-			"Cookie": "REMEMBERME=%3AZmFudC1uZXQ~%3A1824627142%3APK7LCXZoW1ivmrrdt2HCUReNKyH6j1agle_inRfV9w4~7XEf8OvFyqPbQLwwiTkwO1Zb611dcNnb312xoCa0fio~",
+			"Cookie": "REMEMBERME=%3AZmFudC1uZXQ~%3A1828862164%3AiNCqw1KmN_FafTOoamkJD4X4XMJnEA3h37pXjCcj7Nk~7XEf8OvFyqPbQLwwiTkwO1Zb611dcNnb312xoCa0fio~",
 			"Cookie2": "confirm_age=1",
-			"Cookie3": "toast_110=true",
+			"Cookie3": "techaro.lol-anubis-auth-347ddb4a=eyJhbGciOiJFZERTQSIsInR5cCI6IkpXVCJ9.eyJhY3Rpb24iOiJDSEFMTEVOR0UiLCJjaGFsbGVuZ2UiOiIwMWEyNzhmZS02ZWQ4LTcyMTMtOTM5NC1hZDY2ZDA3M2E5YjYiLCJleHAiOjE3OTc0MTI2NzAsImlhdCI6MTc5NzMyNjI3MCwibWV0aG9kIjoiZmFzdCIsIm5iZiI6MTc5NzMyNjIxMCwicG9saWN5UnVsZSI6ImI2OTY1MmMzNmEyNzM3NGMiLCJyZXN0cmljdGlvbiI6IjBlM2MxODZlMDAzNjc4MzliYThhN2I2NjgyNzgxYjk3ZDQwZTM1YmYyYjNlZDAzM2EzMTBmMTBhODIxMDFjZjkifQ.Z-RMXAKeWnEAOjDdj8Brq2pMQxBDXeni6Q3n8XhoWqp2m2TFE2y6MZTVJAJ8EjFLty9-RSmz1eDKXe4Hqhu8DA",
 			"Referer": "https://v3.moonhub.me/"
 			
 		},
@@ -70,9 +70,9 @@
 	"manga_list_complete": {
 		"headers": {
 			"Accept": "*/*",
-			"Cookie": "REMEMBERME=%3AZmFudC1uZXQ~%3A1824627142%3APK7LCXZoW1ivmrrdt2HCUReNKyH6j1agle_inRfV9w4~7XEf8OvFyqPbQLwwiTkwO1Zb611dcNnb312xoCa0fio~",
+			"Cookie": "REMEMBERME=%3AZmFudC1uZXQ~%3A1828862164%3AiNCqw1KmN_FafTOoamkJD4X4XMJnEA3h37pXjCcj7Nk~7XEf8OvFyqPbQLwwiTkwO1Zb611dcNnb312xoCa0fio~",
 			"Cookie2": "confirm_age=1",
-			"Cookie3": "toast_110=true",
+			"Cookie3": "techaro.lol-anubis-auth-347ddb4a=eyJhbGciOiJFZERTQSIsInR5cCI6IkpXVCJ9.eyJhY3Rpb24iOiJDSEFMTEVOR0UiLCJjaGFsbGVuZ2UiOiIwMWEyNzhmZS02ZWQ4LTcyMTMtOTM5NC1hZDY2ZDA3M2E5YjYiLCJleHAiOjE3OTc0MTI2NzAsImlhdCI6MTc5NzMyNjI3MCwibWV0aG9kIjoiZmFzdCIsIm5iZiI6MTc5NzMyNjIxMCwicG9saWN5UnVsZSI6ImI2OTY1MmMzNmEyNzM3NGMiLCJyZXN0cmljdGlvbiI6IjBlM2MxODZlMDAzNjc4MzliYThhN2I2NjgyNzgxYjk3ZDQwZTM1YmYyYjNlZDAzM2EzMTBmMTBhODIxMDFjZjkifQ.Z-RMXAKeWnEAOjDdj8Brq2pMQxBDXeni6Q3n8XhoWqp2m2TFE2y6MZTVJAJ8EjFLty9-RSmz1eDKXe4Hqhu8DA",
 			
 			"Referer": "https://v3.moonhub.me/"
 			
@@ -99,9 +99,9 @@
 	"manga_complete": {
 		"headers": {
 			"Accept": "*/*",
-			"Cookie": "REMEMBERME=%3AZmFudC1uZXQ~%3A1824627142%3APK7LCXZoW1ivmrrdt2HCUReNKyH6j1agle_inRfV9w4~7XEf8OvFyqPbQLwwiTkwO1Zb611dcNnb312xoCa0fio~",
-			"Cookie2": "confirm_age=1",
-			"Cookie3": "toast_110=true",
+			"Cookie": "REMEMBERME=%3AZmFudC1uZXQ~%3A1828862164%3AiNCqw1KmN_FafTOoamkJD4X4XMJnEA3h37pXjCcj7Nk~7XEf8OvFyqPbQLwwiTkwO1Zb611dcNnb312xoCa0fio~",
+			"Cookie3": "confirm_age=1",
+			"Cookie2": "techaro.lol-anubis-auth-347ddb4a=eyJhbGciOiJFZERTQSIsInR5cCI6IkpXVCJ9.eyJhY3Rpb24iOiJDSEFMTEVOR0UiLCJjaGFsbGVuZ2UiOiIwMWEyNzhmZS02ZWQ4LTcyMTMtOTM5NC1hZDY2ZDA3M2E5YjYiLCJleHAiOjE3OTc0MTI2NzAsImlhdCI6MTc5NzMyNjI3MCwibWV0aG9kIjoiZmFzdCIsIm5iZiI6MTc5NzMyNjIxMCwicG9saWN5UnVsZSI6ImI2OTY1MmMzNmEyNzM3NGMiLCJyZXN0cmljdGlvbiI6IjBlM2MxODZlMDAzNjc4MzliYThhN2I2NjgyNzgxYjk3ZDQwZTM1YmYyYjNlZDAzM2EzMTBmMTBhODIxMDFjZjkifQ.Z-RMXAKeWnEAOjDdj8Brq2pMQxBDXeni6Q3n8XhoWqp2m2TFE2y6MZTVJAJ8EjFLty9-RSmz1eDKXe4Hqhu8DA",
 			
 			
 			
@@ -178,7 +178,7 @@
 		"add_tags":   {
          "start": "<collapse-multiple class=\"d-block tags\">",
 		 "end": "</collapse-multiple>", 
-         "after": "href=\"/genre/", "token1": ">", "token2": "</a>",
+         "after": "collapse-multiple.items\"", "token1": ">", "token2": "</a>",
                 "replace":{"match":">...<", "text":""}
 		 
 		},
@@ -203,9 +203,9 @@
 		"add_chapter": {
 			"headers": {
 			"Accept": "*/*",
-			"Cookie": "REMEMBERME=%3AZmFudC1uZXQ~%3A1824627142%3APK7LCXZoW1ivmrrdt2HCUReNKyH6j1agle_inRfV9w4~7XEf8OvFyqPbQLwwiTkwO1Zb611dcNnb312xoCa0fio~",
-			"Cookie2": "confirm_age=1",
-			"Cookie3": "toast_110=true",
+			"Cookie": "REMEMBERME=%3AZmFudC1uZXQ~%3A1828862164%3AiNCqw1KmN_FafTOoamkJD4X4XMJnEA3h37pXjCcj7Nk~7XEf8OvFyqPbQLwwiTkwO1Zb611dcNnb312xoCa0fio~",
+			"Cookie3": "confirm_age=1",
+			"Cookie2": "techaro.lol-anubis-auth-347ddb4a=eyJhbGciOiJFZERTQSIsInR5cCI6IkpXVCJ9.eyJhY3Rpb24iOiJDSEFMTEVOR0UiLCJjaGFsbGVuZ2UiOiIwMWEyNzhmZS02ZWQ4LTcyMTMtOTM5NC1hZDY2ZDA3M2E5YjYiLCJleHAiOjE3OTc0MTI2NzAsImlhdCI6MTc5NzMyNjI3MCwibWV0aG9kIjoiZmFzdCIsIm5iZiI6MTc5NzMyNjIxMCwicG9saWN5UnVsZSI6ImI2OTY1MmMzNmEyNzM3NGMiLCJyZXN0cmljdGlvbiI6IjBlM2MxODZlMDAzNjc4MzliYThhN2I2NjgyNzgxYjk3ZDQwZTM1YmYyYjNlZDAzM2EzMTBmMTBhODIxMDFjZjkifQ.Z-RMXAKeWnEAOjDdj8Brq2pMQxBDXeni6Q3n8XhoWqp2m2TFE2y6MZTVJAJ8EjFLty9-RSmz1eDKXe4Hqhu8DA",
 			
 			
 			
@@ -232,9 +232,9 @@
 		
 	    "headers": {
 			"Accept": "*/*",
-			"Cookie": "REMEMBERME=%3AZmFudC1uZXQ~%3A1824627142%3APK7LCXZoW1ivmrrdt2HCUReNKyH6j1agle_inRfV9w4~7XEf8OvFyqPbQLwwiTkwO1Zb611dcNnb312xoCa0fio~",
-			"Cookie2": "confirm_age=1",
-			"Cookie3": "toast_58=true",
+			"Cookie": "REMEMBERME=%3AZmFudC1uZXQ~%3A1828862164%3AiNCqw1KmN_FafTOoamkJD4X4XMJnEA3h37pXjCcj7Nk~7XEf8OvFyqPbQLwwiTkwO1Zb611dcNnb312xoCa0fio~",
+			"Cookie3": "confirm_age=1",
+			"Cookie2": "techaro.lol-anubis-auth-347ddb4a=eyJhbGciOiJFZERTQSIsInR5cCI6IkpXVCJ9.eyJhY3Rpb24iOiJDSEFMTEVOR0UiLCJjaGFsbGVuZ2UiOiIwMWEyNzhmZS02ZWQ4LTcyMTMtOTM5NC1hZDY2ZDA3M2E5YjYiLCJleHAiOjE3OTc0MTI2NzAsImlhdCI6MTc5NzMyNjI3MCwibWV0aG9kIjoiZmFzdCIsIm5iZiI6MTc5NzMyNjIxMCwicG9saWN5UnVsZSI6ImI2OTY1MmMzNmEyNzM3NGMiLCJyZXN0cmljdGlvbiI6IjBlM2MxODZlMDAzNjc4MzliYThhN2I2NjgyNzgxYjk3ZDQwZTM1YmYyYjNlZDAzM2EzMTBmMTBhODIxMDFjZjkifQ.Z-RMXAKeWnEAOjDdj8Brq2pMQxBDXeni6Q3n8XhoWqp2m2TFE2y6MZTVJAJ8EjFLty9-RSmz1eDKXe4Hqhu8DA",
 		     
 			
 			
