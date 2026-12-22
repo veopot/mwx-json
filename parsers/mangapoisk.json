@@ -1,6 +1,6 @@
 {
  "id":40228,
-   "version":34,
+   "version":35,
    
    "old_sites": [
    "mangapoisk.ru",
@@ -10,13 +10,14 @@
    "mangapoisk.live",
    "mangapoisk.io",
    "mangap.ru",
-   "mangapsk.ru"
+   "mangapsk.ru",
+   "mangapoisk.me"
    ],
    
    
    "title":"MangaPoisk",
-   "host":"https://mangapoisk.me/",
-   "public_link":"https://mangapoisk.me/manga-list",
+   "host":"https://mangapoisk.dev/",
+   "public_link":"https://mangapoisk.dev/manga-list",
    "folder":"mangapoisk",
    "name":"mangapoisk",
    "language":"ru",
@@ -35,10 +36,11 @@
       "email":"fant-net@ya.com"
    },
    "manga_list_complete":{
+	   "headers": { "accept": "*/*" },
       "iterator":{
-         "base_url":"https://mangapoisk.me/manga?page=",
+         "base_url":"https://mangapoisk.dev/manga?page=",
          "append_nums":{
-            "from":0,
+            "from":1,
             "to":324,
             "step":1
          }
@@ -47,18 +49,22 @@
          "next":"<div class=\"manga-card group",
 		 
          "title":{
-            "skip":"href=\"",
+            "after":"href=\"",
             "token1":"title=\"",
+            "token2":"\""
+         },
+		 "uniq":{
+            "token1":"href=\"/manga/",
             "token2":"\""
          },
          "link":{
             "token1":"href=\"",
             "token2":"\"",
-			"replace": { "prefix": "https://mangapoisk.me"}
+			"replace": { "prefix": "https://mangapoisk.dev"}
          },
          "cover":{
 		    "before":"href=\"",
-            "token1":"data-src=\"",
+            "token1":"<img src=\"",
             "token2":"\""
          }
       },
@@ -70,7 +76,7 @@
    
    
    "manga_search_complete": {		
-        "search_link":"https://mangapoisk.me/search?q=$query$&page=$page$",
+        "search_link":"https://mangapoisk.dev/search?q=$query$&page=$page$",
 		"query_type": "GET",
 		
 		 "add_manga":{
@@ -92,9 +98,9 @@
 				
          "cover":{
 			"skip":"href=\"",
-		    "token1":"https://static2.mangapoisk.me/posters/",
+		    "token1":"https://static2.mangapoisk.dev/posters/",
             "token2":"\"",
-			"replace": { "prefix": "https://static2.mangapoisk.me/posters/"}
+			"replace": { "prefix": "https://static2.mangapoisk.dev/posters/"}
          }
       }
 		},	
@@ -104,7 +110,7 @@
    "manga_complete": { 
 	   "headers": {
             "sec-ch-ua-platform": "\"Windows\"",
-            "Referer": "https://mangapoisk.me/",
+            "Referer": "https://mangapoisk.dev/",
             "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
             "sec-ch-ua": "\"Chromium\";v=\"146\", \"Not-A.Brand\";v=\"24\", \"Google Chrome\";v=\"146\"",
             "sec-ch-ua-mobile": "?0"
@@ -124,16 +130,16 @@
 				]},
       
       "uniq":{
-         "token1":"\"url\":\"https:\/\/mangapoisk.me\/manga\/",
+         "token1":"\"url\":\"https:\/\/mangapoisk.dev\/manga\/",
          "token2":"\","
       },
 	  
 	  
       "cover":{
-         "token1":"src=\"https://static2.mangapoisk.me/posters/",
+         "token1":"src=\"https://static2.mangapoisk.dev/posters/",
          "token2":"\"",
 		"replace": {
-				"prefix": "https://static2.mangapoisk.me/posters/"
+				"prefix": "https://static2.mangapoisk.dev/posters/"
 				}          
 		},
 	  
@@ -186,7 +192,7 @@
 		"token1": "&quot;url&quot;:&quot;/manga/",
 		"token2": "&quot", 
 		"replace": [
-		        { "prefix" : "https://mangapoisk.me/manga/" },
+		        { "prefix" : "https://mangapoisk.dev/manga/" },
 		        { "sufix" : "/chaptersList" },
 				{ "match": "\\\\", "text": "" }
 				],
@@ -197,7 +203,7 @@
 				"token2": "\"",
 				
 				"replace": [
-				    {"prefix": "https://mangapoisk.me" },
+				    {"prefix": "https://mangapoisk.dev" },
 					{ "match": "&amp;", "text": "&" }
 				]
 				
@@ -213,7 +219,7 @@
 		"add_chapter":{
 			"headers": {
             "sec-ch-ua-platform": "\"Windows\"",
-            "Referer": "https://mangapoisk.me/",
+            "Referer": "https://mangapoisk.dev/",
             "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
             "sec-ch-ua": "\"Chromium\";v=\"146\", \"Not-A.Brand\";v=\"24\", \"Google Chrome\";v=\"146\"",
             "sec-ch-ua-mobile": "?0"
@@ -230,7 +236,7 @@
 			
             "token1":"href=\"",
             "token2":"\"",
-			"replace": {"prefix" : "https://mangapoisk.me"}
+			"replace": {"prefix" : "https://mangapoisk.dev"}
          },
 		 
 		"uniq":{
@@ -254,7 +260,7 @@
     "add_numeration": true,
         "headers": {
             "sec-ch-ua-platform": "\"Windows\"",
-            "Referer": "https://mangapoisk.me/",
+            "Referer": "https://mangapoisk.dev/",
             "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
             "sec-ch-ua": "\"Chromium\";v=\"146\", \"Not-A.Brand\";v=\"24\", \"Google Chrome\";v=\"146\"",
             "sec-ch-ua-mobile": "?0"
@@ -266,12 +272,12 @@
 	{
 		"start": "class=\"pt-4 mx-auto outline-0 cursor-auto w-full\"",
 		"before": "id=\"",
-		"token1": "src=\"https://static2.mangapoisk.me/pages/",
+		"token1": "src=\"https://static2.mangapoisk.dev/pages/",
 		"token2": "\"",
 		"end": ">Комментарии",
 		"replace":
 		[{
-				"prefix": "https://static2.mangapoisk.me/pages/"
+				"prefix": "https://static2.mangapoisk.dev/pages/"
 			}, {           
 				"match": "data-small-src=\"(.*?)\"",
 				"text": ""
@@ -293,7 +299,7 @@
             "mangas":[
                {
                   "title":"Ванпанчмен",
-                  "link":"https://mangapoisk.me/manga/vanpanchmen",
+                  "link":"https://mangapoisk.dev/manga/vanpanchmen",
                   "uniq":"vanpanchmen"
                }
             ],
@@ -302,12 +308,12 @@
       },
       {
          "proc":"manga_complete",
-         "link":"https://mangapoisk.me/manga/the-solo-leveling-ragnarok-abs3boq",
+         "link":"https://mangapoisk.dev/manga/the-solo-leveling-ragnarok-abs3boq",
 		         
          "title":"Поднятие уровня в одиночку: Рагнарёк | The Solo Leveling: Ragnarok",
          "assert":{
           
-            "cover":"@https://static2.mangapoisk.me/posters/16679/uiThTu1wKIhyRhOzIKg2gwkQLzSzjJMOZrFfQZ5c_mini.jpg",
+            "cover":"@https://static2.mangapoisk.dev/posters/16679/uiThTu1wKIhyRhOzIKg2gwkQLzSzjJMOZrFfQZ5c_mini.jpg",
 		    "summary":"@^(История о жизни одинокого героя)",
             "tags":"@фэнтези",
             "status":"ongoing",
@@ -316,11 +322,11 @@
             "chapters":[
        {
             "folder": "1-1\\",
-            "link": "https://mangapoisk.me/manga/the-solo-leveling-ragnarok/chapter/1-1",
+            "link": "https://mangapoisk.dev/manga/the-solo-leveling-ragnarok/chapter/1-1",
             "title": "Том 1 Глава 1"
         },
         {
-             "link": "https://mangapoisk.me/manga/the-solo-leveling-ragnarok/chapter/1-2",
+             "link": "https://mangapoisk.dev/manga/the-solo-leveling-ragnarok/chapter/1-2",
             "title": "Том 1 Глава 2"
         }
             ]
@@ -328,12 +334,12 @@
       },
       {
          "proc":"chapter_complete",
-         "link": "https://mangapoisk.me/manga/the-solo-leveling-ragnarok-abs3boq/chapter/1-1",
+         "link": "https://mangapoisk.dev/manga/the-solo-leveling-ragnarok-abs3boq/chapter/1-1",
          "assert":{
             "pages":[
-        {"image": "https://static2.mangapoisk.me/pages/102/21889/kqeLYHbs080UHwIiR4Gg50orQD1oni4eEGH0Ld5P.jpg"},
-        {"image": "https://static2.mangapoisk.me/pages/102/21889/fDMDvYppQJoCUXOn6ALRbN3qYHA7ZJxDd9hwG9uS.jpg"},
-        {"image": "https://static2.mangapoisk.me/pages/102/21889/iWr6MGRPMgyGyDgw88j3pplHwrfwzL3W4xrxU7hQ.jpg"}
+        {"image": "https://static2.mangapoisk.dev/pages/102/21889/kqeLYHbs080UHwIiR4Gg50orQD1oni4eEGH0Ld5P.jpg"},
+        {"image": "https://static2.mangapoisk.dev/pages/102/21889/fDMDvYppQJoCUXOn6ALRbN3qYHA7ZJxDd9hwG9uS.jpg"},
+        {"image": "https://static2.mangapoisk.dev/pages/102/21889/iWr6MGRPMgyGyDgw88j3pplHwrfwzL3W4xrxU7hQ.jpg"}
             ],
             "pages_count":"128"
          }
