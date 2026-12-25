@@ -1,6 +1,6 @@
 {
 	"id": 30401,
-	"version": 117,
+	"version": 118,
 	"title": "All Hentai",
 	"old_ids": [
 		1616
@@ -297,8 +297,7 @@
 			"replace": {
 				"prefix": "https:"
 			}
-		},
-		"prefix": "https:"
+		}
 	},
 	"test": [{
 			"proc": "manga_list_complete",
