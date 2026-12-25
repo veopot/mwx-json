@@ -1,6 +1,6 @@
 {
     "id": 30006,
-    "version": 111,
+    "version": 112,
 	
 	"old_ids": [40172],
         "old_sites": [
@@ -96,7 +96,7 @@
 	    { 
             "condition": "<strong>Внимание!</strong>",
 	"headers": {
-	   "cookie": "remember_me=eFhhY3dMZlUlMkYlMkZFaTUwM1o1OXZKdExPclhDSWZPWGx4TnlKTzBCa3ZqNHclM0Q6OUhkd3didmNXQzZxUzhlRkFCUGpZMjFJRWx5Q0ZWeDBLNERIeTF3Y2dkRSUzRA",
+	   "cookie": "remember_me=WTA1QUJaeXl0NEczRWpJeTl0cjVzTmVSZUo2TnJzbXkyaiUyQnFhVGltZE9VJTNEOkVPNTFZbE1RWURLWXBGNGpsUDRMRTBoZFpqazZZUjVWeHRqeHc4bUlzZ0ElM0Q",
 		"Referer": "https://b.zazaza.me/",
 		"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:103.0) Gecko/20100101 Firefox/103.0" 
 		}, 
@@ -176,7 +176,7 @@
 		
             "add_chapter": {
 				"headers": {
-	   "cookie": "remember_me=eFhhY3dMZlUlMkYlMkZFaTUwM1o1OXZKdExPclhDSWZPWGx4TnlKTzBCa3ZqNHclM0Q6OUhkd3didmNXQzZxUzhlRkFCUGpZMjFJRWx5Q0ZWeDBLNERIeTF3Y2dkRSUzRA",
+	   "cookie": "remember_me=WTA1QUJaeXl0NEczRWpJeTl0cjVzTmVSZUo2TnJzbXkyaiUyQnFhVGltZE9VJTNEOkVPNTFZbE1RWURLWXBGNGpsUDRMRTBoZFpqazZZUjVWeHRqeHc4bUlzZ0ElM0Q",
 		"Referer": "https://b.zazaza.me/",
 		"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:103.0) Gecko/20100101 Firefox/103.0" 
 		}, 
@@ -206,7 +206,7 @@
 			"headers": {
 		"Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.9",
 		"Referer": "https://b.zazaza.me/",
-		"cookie": "remember_me=eFhhY3dMZlUlMkYlMkZFaTUwM1o1OXZKdExPclhDSWZPWGx4TnlKTzBCa3ZqNHclM0Q6OUhkd3didmNXQzZxUzhlRkFCUGpZMjFJRWx5Q0ZWeDBLNERIeTF3Y2dkRSUzRA",
+		"cookie": "remember_me=WTA1QUJaeXl0NEczRWpJeTl0cjVzTmVSZUo2TnJzbXkyaiUyQnFhVGltZE9VJTNEOkVPNTFZbE1RWURLWXBGNGpsUDRMRTBoZFpqazZZUjVWeHRqeHc4bUlzZ0ElM0Q",
 		"Accept-Language": "ru-RU,ru;q=0.9,en-US;q=0.8,en;q=0.7"
 		},
 	    
@@ -282,7 +282,7 @@
 		   
             "add_chapter": {
 				"headers": {
-	                "cookie": "remember_me=eFhhY3dMZlUlMkYlMkZFaTUwM1o1OXZKdExPclhDSWZPWGx4TnlKTzBCa3ZqNHclM0Q6OUhkd3didmNXQzZxUzhlRkFCUGpZMjFJRWx5Q0ZWeDBLNERIeTF3Y2dkRSUzRA",
+	                "cookie": "remember_me=WTA1QUJaeXl0NEczRWpJeTl0cjVzTmVSZUo2TnJzbXkyaiUyQnFhVGltZE9VJTNEOkVPNTFZbE1RWURLWXBGNGpsUDRMRTBoZFpqazZZUjVWeHRqeHc4bUlzZ0ElM0Q",
 		            "Referer": "https://b.zazaza.me/",
 		            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:103.0) Gecko/20100101 Firefox/103.0" 
 		        }, 
@@ -315,7 +315,7 @@
 			"headers": {
 		"Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.9",
 		"Referer": "https://b.zazaza.me/",
-		"cookie": "remember_me=eFhhY3dMZlUlMkYlMkZFaTUwM1o1OXZKdExPclhDSWZPWGx4TnlKTzBCa3ZqNHclM0Q6OUhkd3didmNXQzZxUzhlRkFCUGpZMjFJRWx5Q0ZWeDBLNERIeTF3Y2dkRSUzRA",
+		"cookie": "remember_me=WTA1QUJaeXl0NEczRWpJeTl0cjVzTmVSZUo2TnJzbXkyaiUyQnFhVGltZE9VJTNEOkVPNTFZbE1RWURLWXBGNGpsUDRMRTBoZFpqazZZUjVWeHRqeHc4bUlzZ0ElM0Q",
 		"Accept-Language": "ru-RU,ru;q=0.9,en-US;q=0.8,en;q=0.7"
 		},
 	
@@ -391,7 +391,7 @@
 			
             "add_chapter": {
 				"headers": {
-	                "cookie": "remember_me=eFhhY3dMZlUlMkYlMkZFaTUwM1o1OXZKdExPclhDSWZPWGx4TnlKTzBCa3ZqNHclM0Q6OUhkd3didmNXQzZxUzhlRkFCUGpZMjFJRWx5Q0ZWeDBLNERIeTF3Y2dkRSUzRA",
+	                "cookie": "remember_me=WTA1QUJaeXl0NEczRWpJeTl0cjVzTmVSZUo2TnJzbXkyaiUyQnFhVGltZE9VJTNEOkVPNTFZbE1RWURLWXBGNGpsUDRMRTBoZFpqazZZUjVWeHRqeHc4bUlzZ0ElM0Q",
 		            "Referer": "https://b.zazaza.me/",
 		            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:103.0) Gecko/20100101 Firefox/103.0" 
 		        }, 
@@ -421,7 +421,7 @@
 	
    "chapter_complete": {
    "headers": {
-	   "cookie": "remember_me=eFhhY3dMZlUlMkYlMkZFaTUwM1o1OXZKdExPclhDSWZPWGx4TnlKTzBCa3ZqNHclM0Q6OUhkd3didmNXQzZxUzhlRkFCUGpZMjFJRWx5Q0ZWeDBLNERIeTF3Y2dkRSUzRA",
+	   "cookie": "remember_me=WTA1QUJaeXl0NEczRWpJeTl0cjVzTmVSZUo2TnJzbXkyaiUyQnFhVGltZE9VJTNEOkVPNTFZbE1RWURLWXBGNGpsUDRMRTBoZFpqazZZUjVWeHRqeHc4bUlzZ0ElM0Q",
 		"Referer": "https://b.zazaza.me/",
 		"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:103.0) Gecko/20100101 Firefox/103.0" 
 		},                  

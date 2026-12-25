@@ -1,6 +1,6 @@
 {
 	"id": 30401,
-	"version": 116,
+	"version": 117,
 	"title": "All Hentai",
 	"old_ids": [
 		1616
@@ -79,7 +79,7 @@
 	},
 	"manga_list_complete": {
 		"headers": {
-			"cookie": "remember_me=WG9ibGZnZlQ3aXhrRnAxYnFMZ2dJYXZSdTNXcnQ5ODlOaVJwdXB4VHFTMCUzRDolMkYwViUyRjFIbUdTJTJGdXZvbEszREkyMDQ1MktnbGF3dTJXd3ZWV1BYJTJCRExkNWMlM0Q",
+			"cookie": "remember_me=Y3FQbUM1YW5vS3ZuY3BjR0YzME1kOGFvZVJyWCUyQkZLNUJVcXdmeDBkJTJGJTJGTSUzRDpxM0JaRjRxRUpZOHlnaHdMTWQlMkJkJTJGWFBHam90eERwcHpsc05xTjV4UzVyYyUzRA",
 			"Accept": "*/*",
 			"skin": "time",
 			"resize_type": "real",
@@ -132,7 +132,7 @@
 	},
 	"manga_complete": {
 		"headers": {
-			"cookie": "remember_me=WG9ibGZnZlQ3aXhrRnAxYnFMZ2dJYXZSdTNXcnQ5ODlOaVJwdXB4VHFTMCUzRDolMkYwViUyRjFIbUdTJTJGdXZvbEszREkyMDQ1MktnbGF3dTJXd3ZWV1BYJTJCRExkNWMlM0Q",
+			"cookie": "remember_me=Y3FQbUM1YW5vS3ZuY3BjR0YzME1kOGFvZVJyWCUyQkZLNUJVcXdmeDBkJTJGJTJGTSUzRDpxM0JaRjRxRUpZOHlnaHdMTWQlMkJkJTJGWFBHam90eERwcHpsc05xTjV4UzVyYyUzRA",
 			"Accept": "*/*",
 			"skin": "time",
 			"resize_type": "real",
@@ -229,7 +229,7 @@
 		],
 		"add_chapter": {
 			"headers": {
-			"cookie": "remember_me=WG9ibGZnZlQ3aXhrRnAxYnFMZ2dJYXZSdTNXcnQ5ODlOaVJwdXB4VHFTMCUzRDolMkYwViUyRjFIbUdTJTJGdXZvbEszREkyMDQ1MktnbGF3dTJXd3ZWV1BYJTJCRExkNWMlM0Q",
+			"cookie": "remember_me=Y3FQbUM1YW5vS3ZuY3BjR0YzME1kOGFvZVJyWCUyQkZLNUJVcXdmeDBkJTJGJTJGTSUzRDpxM0JaRjRxRUpZOHlnaHdMTWQlMkJkJTJGWFBHam90eERwcHpsc05xTjV4UzVyYyUzRA",
 			"Accept": "*/*",
 			"skin": "time",
 			"resize_type": "real",
@@ -272,7 +272,7 @@
 	},
 	"chapter_complete": {
 		"headers": {
-			"cookie": "remember_me=WG9ibGZnZlQ3aXhrRnAxYnFMZ2dJYXZSdTNXcnQ5ODlOaVJwdXB4VHFTMCUzRDolMkYwViUyRjFIbUdTJTJGdXZvbEszREkyMDQ1MktnbGF3dTJXd3ZWV1BYJTJCRExkNWMlM0Q",
+			"cookie": "remember_me=Y3FQbUM1YW5vS3ZuY3BjR0YzME1kOGFvZVJyWCUyQkZLNUJVcXdmeDBkJTJGJTJGTSUzRDpxM0JaRjRxRUpZOHlnaHdMTWQlMkJkJTJGWFBHam90eERwcHpsc05xTjV4UzVyYyUzRA",
 			
 			"Accept": "*/*",
 			"Referer": "https://20.allhen.online/"
